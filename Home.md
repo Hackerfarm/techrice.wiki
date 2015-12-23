@@ -3,23 +3,24 @@ Welcome to the techrice wiki!
 # Glorious ASCII diagram of the complete system
 
 `
-                                 +---------+
-            900 MHz              | Server  |
-          o)))  )))o             +---------+
-          |        |                  |
-    +-------+     +---------+         |
-    |Saboten|     |Arashi II|---------+
-    +------++     +--------++
-           |               |
-      Solar panel        110 V
+                                     +---------+
+                900 MHz              | Server  |
+              o)))  )))o             +---------+
+              |        |                  |
+        +-------+     +---------+         |
+        |Saboten|     |Arashi II|---------+
+        +------++     +--------++
+               |               |
+          Solar panel        110 V
 
-         900MHz )))o      o))) 3G
-                   |      |
-                  +---------+
-                  |3G board |
-                  +--------++
-                           |
-                       solar panel
+             900MHz )))o      o))) 3G
+                       |      |
+                      +---------+
+                      |3G board |
+                      +--------++
+                               |
+                           solar panel
+
 
 `
 
