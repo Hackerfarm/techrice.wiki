@@ -50,17 +50,13 @@ Tentative date : 15th January 2016
 
 
 ## Longer term tasks
+
  - Write documentation for the saboten boards
  - Write documentation for the Arashi II boards
- - Design 3G boards
- - Assemble 3G boards
- - Write software of the 3G boards
- - Write a documentation for the 3G boards
  
-Server
  - Make a prod server in hackerfarm
  
-3G board
- - design
- - assembly
- - documentation
+ - 3G boards: design
+ - 3G boards: assembly
+ - 3G boards: write software
+ - 3G boards: documentation
