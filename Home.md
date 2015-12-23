@@ -9,11 +9,11 @@ Welcome to the techrice wiki!
               |        |                  |
         +-------+     +---------+         |
         |Saboten|     |Arashi II|---------+
-        +------++     +--------++
-               |               |
-          Solar panel        110 V
-
-             900MHz )))o      o))) 3G
+        +------++     +--------++         |
+               |               |          |
+          Solar panel        110 V        |
+                                          |
+             900MHz )))o      o))) 3G ))))|
                        |      |
                       +---------+
                       |3G board |
