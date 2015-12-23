@@ -53,9 +53,7 @@ Tentative date : 15th January 2016
 
  - Write documentation for the saboten boards
  - Write documentation for the Arashi II boards
- 
  - Make a prod server in hackerfarm
- 
  - 3G boards: design
  - 3G boards: assembly
  - 3G boards: write software
