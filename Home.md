@@ -2,7 +2,7 @@ Welcome to the techrice wiki!
 
 # Glorious ASCII diagram of the complete system
 
-`
+
                                      +---------+
                 900 MHz              | Server  |
               o)))  )))o             +---------+
@@ -22,7 +22,7 @@ Welcome to the techrice wiki!
                            solar panel
 
 
-`
+
 
 # Components
 **Saboten** boards are customized freakduino boards with an RTC, an SD-card, a solar panel controler, an enclosure and of course a 900 MHz radio link.
