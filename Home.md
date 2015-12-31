@@ -44,7 +44,7 @@ Tentative date : 15th January 2016
 
 ### Tasks:
 - Acquire the temperature sensors
-- Finish the assembly of 3 Arashi II boards
+- ~~Finish the assembly of 3 Arashi II boards~~
 - Write the software of the Arashi II boards
 - Installation and set up of the solar panels
 
