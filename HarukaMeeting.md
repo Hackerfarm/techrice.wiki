@@ -14,7 +14,7 @@ Date: 17 Feb 2016
 
 The goal of this deadline is to be as close to a waterproof deployable version as possible. The fields will be flooded by mid-march so if we want to be useful this year, this should be our target for our first deployment.
 
-Goals:
+## Goals:
 
 - **3G board PCB**. Making a 3G version of the arashi will take time so having at least a first version of the PCB for this deadline would be great.
 - **Sonar sensor**. We will use the HC-SR04 for now, anticipating a more water-resistant sonar in the future.
