@@ -33,28 +33,5 @@ The **3G boards**, to be named and designed, will fit the same role as the Arash
 
 # Milestones
 
-## Haruka
-Tentative date : 15th January 2016
-
-### Goals:
-- Create two sensor networks. One in Tokyo, one in Ōyama.
-- Tokyo network will have 1 arashi board and 2+ saboten boards.
-- Ōyama network will have 2 arashi board (one in hackerfarm, one in Noriko shiro) and 1 saboten board placed at hackerfarm.
-- These two networks will have internet connectivity and upload temperature data to a server.
-
-### Tasks:
-- Acquire the temperature sensors
-- ~~Finish the assembly of 3 Arashi II boards~~
-- Write the software of the Arashi II boards
-- Installation and set up of the solar panels
-
-
-## Longer term tasks
-
- - Write documentation for the saboten boards
- - Write documentation for the Arashi II boards
- - Make a prod server in hackerfarm
- - 3G boards: design
- - 3G boards: assembly
- - 3G boards: write software
- - 3G boards: documentation
+- [Haruka] : 15th January 2016
+- [Akebono] : 17th February 2016
