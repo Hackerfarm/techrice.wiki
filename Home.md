@@ -33,5 +33,5 @@ The **3G boards**, to be named and designed, will fit the same role as the Arash
 
 # Milestones
 
-- [Haruka] : 15th January 2016
-- [Akebono] : 17th February 2016
+- [[Haruka]] : 15th January 2016
+- [[Akebono]] : 17th February 2016
