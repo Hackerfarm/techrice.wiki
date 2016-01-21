@@ -16,6 +16,7 @@ The goal of this deadline is to be as close to a waterproof deployable version a
 
 Goals:
 
+- **3G board PCB**. Making a 3G version of the arashi will take time so having at least a first version of the PCB for this deadline would be great.
 - **Sonar sensor**. We will use the HC-SR04 for now, anticipating a more water-resistant sonar in the future.
 - **Outdoor deployment**. It means drilling an enclosure for the sonar, mounting it on a pole, maybe mount a directional antenna as well (and drill the appropriate holes). Soak it with a water hose in a typhoon simulation.
 - **Range testing**. Akiba and David did some range tests with directional antennas. It would be nice to check the range of the cheap omnis as well.
