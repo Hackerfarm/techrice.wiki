@@ -30,8 +30,8 @@ pulseIn is not working on the Saboten, probably pin issues.
 3G module has a power greedy sleep mode
 
 
-Next
-====
+Next deadline
+=============
 
 17th march
 
@@ -42,7 +42,8 @@ Next
 - HC-SR04 sonar sensor working
 - Correct pulseIn problem on saboten
 - Investigate doing the waterproof sonar driver
-
+- SD card on the aggregator (arashi)
+- Have a forum thingie somewhere
 
 **Management**
 
