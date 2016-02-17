@@ -46,13 +46,11 @@ Next
 
 **Management**
 
-Start using issues tracker
-
-Come up with a test plan
+- Start using issues tracker
+- Come up with a test plan
 
 
 **Marketing**
 
-Start a sort of contact list
-
-Try to reactivate techrice Facebook page
+- Start a sort of contact list
+- Try to reactivate techrice Facebook page
