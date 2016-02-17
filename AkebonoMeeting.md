@@ -29,9 +29,10 @@ pulseIn is not working on the Saboten, probably pin issues.
 
 3G module has a power greedy sleep mode
 
+*Sigh* we have to name the deadline
 
-Next deadline
-=============
+Next deadline : Tomo-chan
+=========================
 
 17th march
 
