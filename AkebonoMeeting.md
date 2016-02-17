@@ -16,16 +16,43 @@ Sonar sensor: not done
 
 Outdoor: not done
 
-Blame is to be put to Yves
+Blame is to be put on Yves
+
+Microphone bar works. Yay!
+
+Correct web requests: Done
 
 Discussion
 ==========
 
 pulseIn is not working on the Saboten, probably pin issues.
 
+3G module has a power greedy sleep mode
+
+
 Next
 ====
+
+17th march
+
+**Technical**
+
+- Cost-down version of Saboten. 
+- Outdoor testing
+- HC-SR04 sonar sensor working
+- Correct pulseIn problem on saboten
+- Investigate doing the waterproof sonar driver
+
+
+**Management**
 
 Start using issues tracker
 
 Come up with a test plan
+
+
+**Marketing**
+
+Start a sort of contact list
+
+Try to reactivate techrice Facebook page
