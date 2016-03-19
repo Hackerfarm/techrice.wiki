@@ -17,6 +17,8 @@ We need to add a way to break the supply of the sonar while in idle mode. A tran
 
 We will try using the issue+milestone tracker to keep track of the todo list, instead of these wiki pages. Let's decide at the next meeting if it is sufficient.
 
+With the outdoor testing becoming possible, it would really be worthwhile to have a second saboten board to do tests without interrupting the outdoor tests.
+
 ## Next deadline: Usagi-chan
 
 Date: April 6th. 
