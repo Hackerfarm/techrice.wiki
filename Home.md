@@ -40,4 +40,4 @@ The **3G boards**, to be named and designed, will fit the same role as the Arash
 
 # Miscelaneous
 
-[[SonarTransistor]]
+[[SonarTransistor]]: How to set up a n-channel transistor to shut down the sonar power supply
