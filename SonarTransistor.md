@@ -25,6 +25,15 @@ So we have to disconnect the ground to shut down the sonar. The leakage through 
 
 So here is the final set up:
 
-Vcc
--+-
+       Vcc
+       -+-
+        |
+     [sonar]
+        |
+        T --- GPIO
+        |
+       _|_
+       GND
+      
+
  
