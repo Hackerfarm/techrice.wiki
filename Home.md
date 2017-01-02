@@ -41,3 +41,5 @@ The **3G boards**, to be named and designed, will fit the same role as the Arash
 # Miscelaneous
 
 [[SonarTransistor]]: How to set up a n-channel transistor to shut down the sonar power supply
+
+To install the saboten and arashi board into your arduino IDE, simply unzip the following file in your appropriate hardware/ folder: https://github.com/freaklabs/freaklabs-boards/blob/master/boards/freaklabs-v1.0.0%20-%20manual%20install.zip
